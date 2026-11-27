@@ -100,7 +100,7 @@ ababcbac abacbbac abbacbab abbacbac abcababc abcabacb abcabbac abcabcab abcbacba
 >
 > Could the difference come from a convention we have missed (for instance in the definition of ℒ_m or ℒ′_m, or in how the starting point is treated)? We would very much appreciate any indication.
 >
-> In case it is of interest: our computations suggest that, for directions whose orbit closure is a 2-torus, p(n) = K(n+1) for large n, where K is the ℓ¹-norm of the Plücker coordinates of V ∩ ℤ^d (for θ₀, K = 4).
+> In case it is of interest, this computation came out of a broader (and so far only machine-checked) statement, which we would also be glad to hear your opinion on. Consider an irrational linear flow on a 2-torus cut by finitely many closed geodesics, with face labels per edge. Under a general-position hypothesis, plus a condition on the labels at each multiple point, we find p(n) = Σ_P (n + μ_P − 1) for large n, summed over the meeting points P of the labelled torus, where μ_P is the number of curves through P. For the cube with a 2-dimensional orbit closure this reduces to p(n) = K(n+1), with K the ℓ¹-norm of the Plücker coordinates of V ∩ ℤ^d. For θ₀, K = 4, which gives 4n + 4. For rational tiling polygons it recovers Hubert's directional complexities, e.g. 3(n+2) for the equilateral triangle and 6(n+2) for the 30-60-90 triangle. It also covers right prisms with a 2-dimensional orbit closure. The separation step relies on Galperin–Krüger–Troubetzkoy (1995). We are aware that, as non-specialists, we may have misunderstood something, and θ₀ is exactly where our statement and your theorem appear to disagree. A write-up and the scripts are available at https://github.com/luighearthur-glitch/hypercube-billiard-rank2.
 >
 > Thank you very much for your time.
 >
@@ -108,7 +108,7 @@ ababcbac abacbbac abbacbab abbacbac abcababc abcabacb abcabbac abcabcab abcbacba
 > [NOME]
 > [CONTATO]
 
-(Antes de enviar: anexar a lista de palavras de n = 8 e, se o usuário quiser, os scripts.)
+(Antes de enviar: o usuário ou a sessão explicadora preenche [NOME], [CONTATO] e https://github.com/luighearthur-glitch/hypercube-billiard-rank2, anexa a lista de palavras de n = 8 e confere o texto. Atualizado em 27/11 para refletir o Teorema U (teorema_U.md v1.1).)
 
 ---
 
