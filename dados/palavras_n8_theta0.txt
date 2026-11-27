@@ -1,0 +1,4 @@
+theta0, m=(0,0.1234567,0.7777777), n=8: 36 palavras distintas
+ababcbac abacbbac abbacbab abbacbac abcababc abcabacb abcabbac abcabcab abcbacba acbabcab acbacbab acbbacba babcabab babcabac babcabba babcabca babcbacb bacbabca bacbacba bacbbacb bbacbabc bbacbacb bcababcb bcabacbb bcabbacb bcabcabb bcbacbab cababcba cabacbba cabbacba cabcabba cbabcaba cbabcabb cbabcabc cbacbabc cbbacbab
+ocorrencia minima: 19422 max: 157378
+frequencias das letras: {'a': 0.3333, 'b': 0.412, 'c': 0.2546}
