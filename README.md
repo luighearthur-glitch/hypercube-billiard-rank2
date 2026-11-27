@@ -56,6 +56,29 @@ Known failure modes, which the hypotheses exclude: special starting points (the 
 
 `nota_bilhar_v2.md` is the current version. Structure: reduction to a linear flow on T² cut by families of closed geodesics; Lemma 1 (the K(n+1) cut points and what each one changes: a swap of two adjacent letters for depth ≥ 1, a shift for corner copies); Lemma 2 (distinct flow lines have distinct infinite codings); Lemma 3 (eventual injectivity, by a "minimal altered position" argument, with the corner-copy case handled separately). The lemma most in need of human checking is Lemma 3, Steps 3–7. `docs/revisao_v2.md` is an AI review that could not break it; `docs/esboco_prova_v1_A_p2.md` is the earlier, flawed version, kept for transparency.
 
+## Generalization: Theorem U (added 27 Nov 2026, later the same day)
+
+The cube result turned out to be one case of a more general statement, worked out in `docs/teorema_U_prova_A.md` (proof, agent A) and `docs/teorema_U_revisao_B.md` (review and completion of the separation lemma, agent B).
+
+**Setting.** A linear flow of irrational slope on T², cut by finitely many closed geodesics transversal to the flow, each *edge* carrying a label (labels may change at multiple points). Let P range over the multiple points, μ_P ≥ 2 the number of curves through P, and D the degree of the covering on which the labels become periodic.
+
+**Hypothesis (H_ext).** At every multiple point, with σ₁,…,σ_μ the curves in crossing order from one side: ℓ⁺(σ₁) ≠ ℓ⁻(σ_μ) and ℓ⁺(σ_μ) ≠ ℓ⁻(σ₁). (For μ = 2 with constant labels this just says the two curves have different labels.)
+
+**Statement.** Under (H_ext), the genericity conditions (G0), (G2′), (G3′) for almost every starting point, and the separation lemma (distinct flow lines have distinct infinite codings),
+
+    p(n) = Σ_{P ∈ T′} (n + μ_P − 1) = D · Σ_{P ∈ T} (n + μ_P − 1)   for n ≥ n₀.
+
+**Special cases.** Cube of rank 2 (all μ = 2): K(n+1). Rational polygons: Hubert's formula (1995), e.g. 3(n+2), 4(n+2), 6(n+2). Right prisms over tiling polygons with irrational base direction: D·Σ(n+μ−1), verified in 17 prisms and 4 further cases with a single counter (`docs/teorema_U_revisao_B.md` §1).
+
+**Status, honestly.**
+- Lemmas 1M′ (cut points with multiplicity, genuineness) and 3M′ (eventual injectivity, including distinct copies of the same multiple point) are written and were reviewed between the two agents.
+- The separation lemma is proved by counting for the cube; for polygons it is Galperin–Krüger–Troubetzkoy, CMP 169 (1995), Thm 3.2 ("non-periodic forward code ⇒ unique point"), **cited from two secondary sources, not read in the original**; for prisms it is reduced to the base polygon by projection plus a density argument for the vertical coordinate.
+- (H_ext) was checked automatically in 14 prisms and 4 polygons (0 violations; the detector was validated on controls with merged labels).
+- Counterexamples show the hypotheses are needed: a palindromic label block at a μ = 4 point gives bounded p(n); a block with ℓ(σ₁) = ℓ(σ_μ) loses j*−1 in the constant plus one permanent coincidence between copies.
+- About n₀: two candidate formulas failed; only the bound n₀ ≤ 2·N_F (N_F as defined in the agents' F5 notes, a count of cut points at the geometric slack) held in 34/34 cases. The exact profile below n₀, with its plateaus, is computed exactly by a geometric algorithm (`docs/`, F5) verified on 10 pre-registered cases, but not proved.
+
+Everything in this section is AI-written and AI-reviewed. **No human has checked it.**
+
 ## Reproduce
 
 Python 3.12 with numpy (and scipy for the exact LP). Each script runs in seconds to a few minutes on a laptop.
