@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Factor complexity of hypercube billiard words with two-dimensional orbit closure: conjecture p(n) = K(n+1) with K the l1-norm of the Plücker coordinates, numerical evidence and an unreviewed proof"
+authors:
+  - name: "Arthur (GitHub: luighearthur-glitch)"
+date-released: 2026-11-27
+version: "0.1"
+repository-code: "https://github.com/luighearthur-glitch/hypercube-billiard-rank2"
+license: "MIT (code), CC-BY-4.0 (text and data)"
+keywords:
+  - billiard words
+  - hypercube billiard
+  - factor complexity
+  - Sturmian words
+  - linear flows on the torus
+  - Plücker coordinates
+notes: "Research conducted with AI agents in a proponent/critic debate; the proof has not been reviewed by a human mathematician."
