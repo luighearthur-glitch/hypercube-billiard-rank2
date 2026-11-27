@@ -58,7 +58,7 @@ Known failure modes, which the hypotheses exclude: special starting points (the 
 
 ## Generalization: Theorem U (added 27 Nov 2026, later the same day)
 
-The cube result turned out to be one case of a more general statement, worked out in `docs/teorema_U_prova_A.md` (proof, agent A) and `docs/teorema_U_revisao_B.md` (review and completion of the separation lemma, agent B).
+The cube result turned out to be one case of a more general statement. The consolidated note is **`teorema_U.md`** (v1.1, with a changelog at the top). The working documents behind it are `docs/teorema_U_prova_A.md` (first proof, agent A), `docs/teorema_U_revisao_B.md` (review and completion of the separation lemma, agent B) and the independent review that produced the v1.1 corrections.
 
 **Setting.** A linear flow of irrational slope on T², cut by finitely many closed geodesics transversal to the flow, each *edge* carrying a label (labels may change at multiple points). Let P range over the multiple points, μ_P ≥ 2 the number of curves through P, and D the degree of the covering on which the labels become periodic.
 
